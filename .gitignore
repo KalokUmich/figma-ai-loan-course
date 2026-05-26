@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build output
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Claude Code local (personal) settings — keep project CLAUDE.md, ignore local overrides
+.claude/settings.local.json
+
+# office / libreoffice temp & lock files
+~$*
+.~lock.*#
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.local
